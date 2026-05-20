@@ -1,0 +1,196 @@
+{
+  "id": "vidskiptafraedi-1-ar-bs-haust-2026",
+  "title": "Viðskiptafræði 1. ár BS – öll kjörsvið",
+  "department": "Viðskiptafræðideild",
+  "semester": "Haustmisseri 2026",
+  "programme": "Viðskiptafræði BS",
+  "year": "1. ár",
+  "roomLegend": "Hb-Háskólabíó, Hb-Ss Stóri salurinn, Ág-Árnagarður, O-Oddi, A-Aðalbygging HÍ, L-Lögberg, Ht-Háskólatorg",
+  "days": [
+    "Mánudagur",
+    "Þriðjudagur",
+    "Miðvikudagur",
+    "Fimmtudagur",
+    "Föstudagur",
+    "Laugardagur"
+  ],
+  "slots": [
+    {
+      "start": "08:20",
+      "end": "09:00",
+      "label": "08:20–09:00"
+    },
+    {
+      "start": "09:10",
+      "end": "09:50",
+      "label": "09:10–09:50"
+    },
+    {
+      "start": "10:00",
+      "end": "10:40",
+      "label": "10:00–10:40"
+    },
+    {
+      "start": "10:50",
+      "end": "11:30",
+      "label": "10:50–11:30"
+    },
+    {
+      "start": "11:40",
+      "end": "12:20",
+      "label": "11:40–12:20"
+    },
+    {
+      "start": "12:30",
+      "end": "13:10",
+      "label": "12:30–13:10"
+    },
+    {
+      "start": "13:20",
+      "end": "14:00",
+      "label": "13:20–14:00"
+    },
+    {
+      "start": "14:10",
+      "end": "14:50",
+      "label": "14:10–14:50"
+    },
+    {
+      "start": "15:00",
+      "end": "15:40",
+      "label": "15:00–15:40"
+    },
+    {
+      "start": "15:50",
+      "end": "16:30",
+      "label": "15:50–16:30"
+    },
+    {
+      "start": "16:40",
+      "end": "17:20",
+      "label": "16:40–17:20"
+    },
+    {
+      "start": "17:30",
+      "end": "18:10",
+      "label": "17:30–18:10"
+    },
+    {
+      "start": "18:20",
+      "end": "19:00",
+      "label": "18:20–19:00"
+    }
+  ],
+  "events": [
+    {
+      "day": "Föstudagur",
+      "start": "08:20",
+      "end": "11:30",
+      "courseCode": "VIÐ101G",
+      "courseName": "Inngangur að markaðsfræði",
+      "teacher": "ÞÖG/HuSæ",
+      "room": "Ht-102",
+      "note": ""
+    },
+    {
+      "day": "Fimmtudagur",
+      "start": "10:00",
+      "end": "13:10",
+      "courseCode": "VIÐ157G",
+      "courseName": "Vinnulag í viðskiptafræði",
+      "teacher": "ESK/BÓ",
+      "room": "Ht-102",
+      "note": ""
+    },
+    {
+      "day": "Mánudagur",
+      "start": "13:20",
+      "end": "14:50",
+      "courseCode": "VIÐ103G",
+      "courseName": "Inngangur að fjárhagsbókhaldi",
+      "teacher": "JAB",
+      "room": "HB-1",
+      "note": ""
+    },
+    {
+      "day": "Þriðjudagur",
+      "start": "13:20",
+      "end": "14:50",
+      "courseCode": "VIÐ102G",
+      "courseName": "Stærðfræði A",
+      "teacher": "HS",
+      "room": "Ht-103",
+      "note": "100 manna stofa með skrifborðum"
+    },
+    {
+      "day": "Miðvikudagur",
+      "start": "13:20",
+      "end": "14:50",
+      "courseCode": "VIÐ103G",
+      "courseName": "Inngangur að fjárhagsbókhaldi",
+      "teacher": "JAB",
+      "room": "Hb-1",
+      "note": ""
+    },
+    {
+      "day": "Fimmtudagur",
+      "start": "13:20",
+      "end": "14:50",
+      "courseCode": "VIÐ102G",
+      "courseName": "Stærðfræði A",
+      "teacher": "HS",
+      "room": "Ht-102",
+      "note": ""
+    },
+    {
+      "day": "Mánudagur",
+      "start": "15:00",
+      "end": "16:30",
+      "courseCode": "VIÐ105G",
+      "courseName": "Rekstrarhagfræði I",
+      "teacher": "SA",
+      "room": "HT-102",
+      "note": ""
+    },
+    {
+      "day": "Miðvikudagur",
+      "start": "15:50",
+      "end": "17:20",
+      "courseCode": "VIÐ105G",
+      "courseName": "Rekstrarhagfræði I",
+      "teacher": "SA",
+      "room": "Ht-102",
+      "note": "Ekki kennt 30/9 en í staðinn föstudaginn 2/10"
+    }
+  ],
+  "teachers": [
+    {
+      "initials": "BÓ",
+      "name": "Bryndís Ólafsdóttir"
+    },
+    {
+      "initials": "ESK",
+      "name": "Erla S. Kristjánsdóttir"
+    },
+    {
+      "initials": "HS",
+      "name": "Hersir Sigurgeirsson"
+    },
+    {
+      "initials": "HuSæ",
+      "name": "Hugi Sævarsson"
+    },
+    {
+      "initials": "JAB",
+      "name": "Jón Arnar Baldursson"
+    },
+    {
+      "initials": "SA",
+      "name": "Sveinn Agnarsson"
+    },
+    {
+      "initials": "ÞÖG",
+      "name": "Þórhallur Ö. Guðlaugsson"
+    }
+  ]
+}
